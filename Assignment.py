@@ -1,13 +1,4 @@
-#Write a loop that calculates the sum of numbers from 1 to 100.
-total = 0
-index = 0
-while index <= 100:
-    total = total + index
-    index = index + 1
-print ("The sum of a number is : ",total)
-
-
-#Print all even numbers between 1 and 50 using a `for` loop.
+#Write a loop that calculate the sum of a number from 1 to 100
 total = 0
 for i in range(1,101):
     total += i
